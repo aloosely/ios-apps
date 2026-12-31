@@ -1,0 +1,606 @@
+{
+  "name": "iOS Studio",
+  "identifier": "io.github.aloosely.ios-apps",
+  "subtitle": "Apps for iPhone and iPad",
+  "description": "A collection of personal apps for iOS and iPadOS 17 or later. Sign each app before installing.",
+  "website": "https://github.com/aloosely/ios-apps",
+  "sourceURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/repo.json",
+  "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Daylight.png",
+  "tintColor": "#2864C8",
+  "apps": [
+    {
+      "name": "Click",
+      "subtitle": "A thumb wheel music player",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Click",
+      "localizedDescription": "Spin the thumb wheel through albums, press the orange centre to select a track and tap its cover to open the queue. Import your own audio from Files.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Click.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Spin the thumb wheel through albums, press the orange centre to select a track and tap its cover to open the queue. Import your own audio from Files.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Click.ipa",
+          "size": 502497,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Spin the thumb wheel through albums, press the orange centre to select a track and tap its cover to open the queue. Import your own audio from Files.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Click.ipa",
+      "size": 502497,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Daylight",
+      "subtitle": "World clock and sunlight globe",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Daylight",
+      "localizedDescription": "Turn the globe to follow the sun across your saved cities. Scrub through tomorrow and jump back to now. Watch the day and night boundary move.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Daylight.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Turn the globe to follow the sun across your saved cities. Scrub through tomorrow and jump back to now. Watch the day and night boundary move.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Daylight.ipa",
+          "size": 2635800,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Turn the globe to follow the sun across your saved cities. Scrub through tomorrow and jump back to now. Watch the day and night boundary move.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Daylight.ipa",
+      "size": 2635800,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Dial",
+      "subtitle": "Internet radio with six presets",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Dial",
+      "localizedDescription": "Tune a tabletop radio with a weighted dial. Assign six stations to keys and set a sleep timer. Bring direct HTTPS stream links.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Dial.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Tune a tabletop radio with a weighted dial. Assign six stations to keys and set a sleep timer. Bring direct HTTPS stream links.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Dial.ipa",
+          "size": 1084265,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Tune a tabletop radio with a weighted dial. Assign six stations to keys and set a sleep timer. Bring direct HTTPS stream links.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Dial.ipa",
+      "size": 1084265,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Flap",
+      "subtitle": "Split-flap clock and focus timer",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Flap",
+      "localizedDescription": "Keep a split-flap clock on your desk. Switch to a focus countdown or compare two time zones. The timer finishes with a visual cue.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Flap.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Keep a split-flap clock on your desk. Switch to a focus countdown or compare two time zones. The timer finishes with a visual cue.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Flap.ipa",
+          "size": 149866,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Keep a split-flap clock on your desk. Switch to a focus countdown or compare two time zones. The timer finishes with a visual cue.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Flap.ipa",
+      "size": 149866,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Folio",
+      "subtitle": "Handwriting, PDFs and study cards",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Folio",
+      "localizedDescription": "Write on layered PDFs, keep a reference beside your work and turn examples into study cards. Check calculations, replay notes and export LaTeX. Start with a PDF copy. Keep the original in Goodnotes. Includes a widget extension.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Folio.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-30",
+          "localizedDescription": "Write on layered PDFs, keep a reference beside your work and turn examples into study cards. Check calculations, replay notes and export LaTeX. Start with a PDF copy. Keep the original in Goodnotes. Includes a widget extension.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Folio.ipa",
+          "size": 4578034,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-30",
+      "versionDescription": "Write on layered PDFs, keep a reference beside your work and turn examples into study cards. Check calculations, replay notes and export LaTeX. Start with a PDF copy. Keep the original in Goodnotes. Includes a widget extension.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCalendarsFullAccessUsageDescription": "Show your events and attach notebooks when you open the planner.",
+          "NSCameraUsageDescription": "Scan worksheets into your local notebook.",
+          "NSFaceIDUsageDescription": "Unlock your notebooks on this device.",
+          "NSMicrophoneUsageDescription": "Record audio linked to notebook pages when you start a recording.",
+          "NSRemindersFullAccessUsageDescription": "View and manage reminders when you connect the planner.",
+          "NSSpeechRecognitionUsageDescription": "Transcribe your recordings on this device when requested."
+        }
+      },
+      "version": "0.4.1",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Folio.ipa",
+      "size": 4578034,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Glide",
+      "subtitle": "Trackpad and media remote for Mac",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Glide",
+      "localizedDescription": "Move the Mac pointer, scroll with two fingers and use media keys from your phone. Pair with StudioHelper on your Mac.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Glide.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Move the Mac pointer, scroll with two fingers and use media keys from your phone. Pair with StudioHelper on your Mac.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Glide.ipa",
+          "size": 2479202,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Move the Mac pointer, scroll with two fingers and use media keys from your phone. Pair with StudioHelper on your Mac.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the one-time pairing QR shown in your Mac helper.",
+          "NSLocalNetworkUsageDescription": "Find and pair with your StudioHelper Mac on this local network."
+        }
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Glide.ipa",
+      "size": 2479202,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Golden",
+      "subtitle": "Sun angles and photo planning",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Golden",
+      "localizedDescription": "Plan a sunset shot with a map, sun angles and a camera overlay. Save a viewpoint for another day. Check the compass and local time zone.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Golden.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Plan a sunset shot with a map, sun angles and a camera overlay. Save a viewpoint for another day. Check the compass and local time zone.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Golden.ipa",
+          "size": 1405113,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Plan a sunset shot with a map, sun angles and a camera overlay. Save a viewpoint for another day. Check the compass and local time zone.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Overlay the solar path on the rear camera without recording.",
+          "NSLocationWhenInUseUsageDescription": "Place the predicted solar path at your position and correct the compass for true north.",
+          "NSMotionUsageDescription": "Align sun markers with your camera tilt."
+        }
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Golden.ipa",
+      "size": 1405113,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Handycam",
+      "subtitle": "Vintage camcorder effects",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Handycam",
+      "localizedDescription": "Hold the zoom rocker, print the date onto a take and give it the grain and tracking of an old camcorder. Rotate the phone before pressing record.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Handycam.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Hold the zoom rocker, print the date onto a take and give it the grain and tracking of an old camcorder. Rotate the phone before pressing record.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Handycam.ipa",
+          "size": 244255,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Hold the zoom rocker, print the date onto a take and give it the grain and tracking of an old camcorder. Rotate the phone before pressing record.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Capture images with the viewfinder and lens controls.",
+          "NSMicrophoneUsageDescription": "Record sound with each video. You can also record silently.",
+          "NSPhotoLibraryAddUsageDescription": "Save a new copy to Photos. Original files stay untouched."
+        }
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Handycam.ipa",
+      "size": 244255,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Inspect",
+      "subtitle": "Photo metadata and GPS removal",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Inspect",
+      "localizedDescription": "Read capture details and location tags. Make a separate JPEG and check its GPS fields before sharing. Sign the included share extension too.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Inspect.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Read capture details and location tags. Make a separate JPEG and check its GPS fields before sharing. Sign the included share extension too.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Inspect.ipa",
+          "size": 147502,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Read capture details and location tags. Make a separate JPEG and check its GPS fields before sharing. Sign the included share extension too.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Save a new copy to Photos. Original files stay untouched."
+        }
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Inspect.ipa",
+      "size": 147502,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Lab",
+      "subtitle": "Tone curves and batch photo edits",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Lab",
+      "localizedDescription": "Shape a tone curve, drag across the image to compare edits and apply the same recipe to a batch. Keep the recipe and original photos.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Lab.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Shape a tone curve, drag across the image to compare edits and apply the same recipe to a batch. Keep the recipe and original photos.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Lab.ipa",
+          "size": 152662,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Shape a tone curve, drag across the image to compare edits and apply the same recipe to a batch. Keep the recipe and original photos.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Save a new copy to Photos. Original files stay untouched."
+        }
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Lab.ipa",
+      "size": 152662,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Lava",
+      "subtitle": "Interactive liquid colour",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Lava",
+      "localizedDescription": "Swirl streams of glowing colour with your fingers. Change the palette, tilt the pool and share a frame. Use a smaller grid to reduce power use.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Lava.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Swirl streams of glowing colour with your fingers. Change the palette, tilt the pool and share a frame. Use a smaller grid to reduce power use.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Lava.ipa",
+          "size": 266752,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Swirl streams of glowing colour with your fingers. Change the palette, tilt the pool and share a frame. Use a smaller grid to reduce power use.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMotionUsageDescription": "Use tilt to move the liquid when enabled."
+        }
+      },
+      "version": "1.0.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Lava.ipa",
+      "size": 266752,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Manual",
+      "subtitle": "Camera with manual focus",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Manual",
+      "localizedDescription": "Dial in focus with a knurled wheel. Check the loupe, edge peaking and highlight warnings before you shoot. Lens controls vary by device.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Manual.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Dial in focus with a knurled wheel. Check the loupe, edge peaking and highlight warnings before you shoot. Lens controls vary by device.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Manual.ipa",
+          "size": 244171,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Dial in focus with a knurled wheel. Check the loupe, edge peaking and highlight warnings before you shoot. Lens controls vary by device.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Capture images with the viewfinder and lens controls.",
+          "NSPhotoLibraryAddUsageDescription": "Save a new copy to Photos. Original files stay untouched."
+        }
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Manual.ipa",
+      "size": 244171,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Scan",
+      "subtitle": "Scan pages to searchable PDFs",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Scan",
+      "localizedDescription": "Capture a stack of worksheets, review each page and export a searchable PDF. Check the recognised text before filing.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Scan.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Capture a stack of worksheets, review each page and export a searchable PDF. Check the recognised text before filing.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Scan.ipa",
+          "size": 2962297,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Capture a stack of worksheets, review each page and export a searchable PDF. Check the recognised text before filing.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan a paper document for on-device text recognition."
+        }
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Scan.ipa",
+      "size": 2962297,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Spin",
+      "subtitle": "A vinyl player for Apple Music and Spotify",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Spin",
+      "localizedDescription": "Browse album covers and play records on a virtual turntable. Spotify Connect requires your own client ID. This FlareStore edition includes a widget. Sign both targets with a shared App Group. If your profile cannot sign widgets, use the widget-free IPA linked on the repository page.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Spin.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.7.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Browse album covers and play records on a virtual turntable. Spotify Connect requires your own client ID. This FlareStore edition includes a widget. Sign both targets with a shared App Group. If your profile cannot sign widgets, use the widget-free IPA linked on the repository page.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Spin-FlareStore.ipa",
+          "size": 1788744,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Browse album covers and play records on a virtual turntable. Spotify Connect requires your own client ID. This FlareStore edition includes a widget. Sign both targets with a shared App Group. If your profile cannot sign widgets, use the widget-free IPA linked on the repository page.",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Browse your albums and follow playback in the Music app.",
+          "NSLocalNetworkUsageDescription": "Connect to the Roon Server you specify on your home network.",
+          "NSMotionUsageDescription": "Tilt your device to shift the liquid inside the record."
+        }
+      },
+      "version": "0.7.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Spin-FlareStore.ipa",
+      "size": 1788744,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Switchboard",
+      "subtitle": "Custom shortcut panels for Mac",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Switchboard",
+      "localizedDescription": "Build a panel of shortcuts and app launchers for your Mac, then trigger them from the iPad. Pair with StudioHelper on your Mac.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Switchboard.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Build a panel of shortcuts and app launchers for your Mac, then trigger them from the iPad. Pair with StudioHelper on your Mac.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Switchboard.ipa",
+          "size": 2397534,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Build a panel of shortcuts and app launchers for your Mac, then trigger them from the iPad. Pair with StudioHelper on your Mac.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan the one-time pairing QR shown in your Mac helper.",
+          "NSLocalNetworkUsageDescription": "Find and pair with your StudioHelper Mac on this local network."
+        }
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Switchboard.ipa",
+      "size": 2397534,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Take",
+      "subtitle": "Video camera with live colour grading",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Take",
+      "localizedDescription": "Record a graded clip with exposure lock, adjustable white balance and a live preview of the look. Enable the mic before recording sound.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Take.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Record a graded clip with exposure lock, adjustable white balance and a live preview of the look. Enable the mic before recording sound.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Take.ipa",
+          "size": 244123,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Record a graded clip with exposure lock, adjustable white balance and a live preview of the look. Enable the mic before recording sound.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Capture images with the viewfinder and lens controls.",
+          "NSMicrophoneUsageDescription": "Record sound with each video. You can also record silently.",
+          "NSPhotoLibraryAddUsageDescription": "Save a new copy to Photos. Original files stay untouched."
+        }
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Take.ipa",
+      "size": 244123,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Tray",
+      "subtitle": "A drag-and-drop shelf for files and links",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Tray",
+      "localizedDescription": "Drop text, links and files onto a shelf. Pin favourites, preview a group and drag items out again. Try it beside another app on iPad.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Tray.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Drop text, links and files onto a shelf. Pin favourites, preview a group and drag items out again. Try it beside another app on iPad.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Tray.ipa",
+          "size": 2435377,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Drop text, links and files onto a shelf. Pin favourites, preview a group and drag items out again. Try it beside another app on iPad.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "0.1.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Tray.ipa",
+      "size": 2435377,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Weatherdesk",
+      "subtitle": "Ambient sound mixer",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Weatherdesk",
+      "localizedDescription": "Mix rain, surf and six more ambient sounds. Solo a channel and save the fader positions as a scene. Add your own loops from Files.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Weatherdesk.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Mix rain, surf and six more ambient sounds. Solo a channel and save the fader positions as a scene. Add your own loops from Files.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Weatherdesk.ipa",
+          "size": 884196,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Mix rain, surf and six more ambient sounds. Solo a channel and save the fader positions as a scene. Add your own loops from Files.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Weatherdesk.ipa",
+      "size": 884196,
+      "minOSVersion": "17.0"
+    },
+    {
+      "name": "Window",
+      "subtitle": "A train window at dusk",
+      "developerName": "aloosely",
+      "bundleIdentifier": "personal.brian.Window",
+      "localizedDescription": "Watch the hills pass from a train at dusk. Adjust the rain, reflections and sound over a scene or your own film. Tap the view to hide controls.",
+      "iconURL": "https://raw.githubusercontent.com/aloosely/ios-apps/main/icons/Window.png",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-29",
+          "localizedDescription": "Watch the hills pass from a train at dusk. Adjust the rain, reflections and sound over a scene or your own film. Tap the view to hide controls.",
+          "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Window.ipa",
+          "size": 914552,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "versionDate": "2026-12-29",
+      "versionDescription": "Watch the hills pass from a train at dusk. Adjust the rain, reflections and sound over a scene or your own film. Tap the view to hide controls.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "downloadURL": "https://github.com/aloosely/ios-apps/releases/download/2026.12.31/Window.ipa",
+      "size": 914552,
+      "minOSVersion": "17.0"
+    }
+  ],
+  "news": []
+}
